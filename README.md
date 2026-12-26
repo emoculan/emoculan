@@ -1,6 +1,6 @@
 <div align="center">
   <h2>emoculan</h2>
-  <p>Software Engineer · Fullstack & Mobile</p>
+  <p>Engineer · Fullstack & Mobile</p>
 </div>
 
 ---
